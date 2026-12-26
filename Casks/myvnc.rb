@@ -13,7 +13,7 @@ cask "myvnc" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "MyVNC.app"
