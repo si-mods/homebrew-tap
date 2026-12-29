@@ -1,6 +1,6 @@
 cask "myvnc" do
-  version "0.10.14"
-  sha256 "40dcfdda8f01facf219a664b898d63526a971380454aa3e7e4d0627b5e6630d7"
+  version "1.0.0"
+  sha256 "0c0c4cb13bbb6c432f8a92cfb8edd446c34772ff08aaa75d8428a67414a035cd"
 
   url "https://github.com/si-mods/MyVNC/releases/download/v#{version}/MyVNC-#{version}-arm64.dmg"
   name "MyVNC"
